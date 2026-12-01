@@ -11,7 +11,7 @@
 
 ### 👋 Hi, I'm İkbal
 
-Doctoral researcher at **KAUST**. I build **agentic engineering pipelines**: AI agents that read a spec or a 3D scan,
+I build **agentic engineering pipelines**: AI agents that read a spec or a 3D scan,
 model the part in real CAD (build123d, Siemens NX, SolidWorks), **measure their own output**, and only hand it over when
 the numbers pass.
 
