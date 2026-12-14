@@ -16,7 +16,7 @@ model the part in real CAD (build123d, Siemens NX, SolidWorks), **measure their 
 the numbers pass.
 
 - 🔭 **Now:** blind CAD benchmarks for agents (Agentic CAD League, ReCADBench) and scan → design-intent CAD
-- 🧩 **Also:** MCP servers that let agents drive Siemens NX, and Claude skills for scan → CAD
+- 🧩 **Also:** [turkisi-cad-agent](https://github.com/TurkisiEngineering/turkisi-cad-agent) for CAD workflows and [turkisi-cad-hub](https://github.com/TurkisiEngineering/turkisi-cad-hub) for our Turkish CAD community
 - 🤝 **Open to:** collaborations on agentic AI for engineering, CAD benchmarks, MCP tooling
 
 <p align="center">
@@ -27,12 +27,12 @@ the numbers pass.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/mikbalarikan/ReCADBench"><img src="assets/cards/recadbench.svg" alt="ReCADBench: scan to parametric CAD reverse-engineering benchmark for AI agents" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/TurkisiEngineering/turkisi-cad"><img src="assets/cards/turkisi-cad.svg" alt="turkisi-cad: Agentic CAD League, 4 CAD tools, 5 harnesses, 45 parts" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/TurkisiEngineering/turkisi-cad-agent"><img src="assets/cards/turkisi-cad-agent.svg" alt="turkisi-cad-agent • CAD modeling, measurement and independent review" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/TurkisiEngineering/turkisi-cad-hub"><img src="assets/cards/turkisi-cad-hub.svg" alt="turkisi-cad-hub • Turkish CAD community, live courses and projects" width="100%"></a></td>
   </tr>
   <tr>
+    <td width="50%"><a href="https://github.com/mikbalarikan/ReCADBench"><img src="assets/cards/recadbench.svg" alt="ReCADBench: scan to parametric CAD reverse-engineering benchmark for AI agents" width="100%"></a></td>
     <td width="50%"><a href="https://github.com/mikbalarikan/agentic_STL-to-CAD"><img src="assets/cards/agentic-stl-to-cad.svg" alt="agentic_STL-to-CAD: SKILL.md reverse-engineering pipeline" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/DreamEnding/NX_MCP"><img src="assets/cards/nx.svg" alt="NX MCP: MCP servers for Siemens NX" width="100%"></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/mikbalarikan/PoCAD"><img src="assets/cards/pocad.svg" alt="PoCAD: Android phone CAD station with live 3D viewer and Claude Code chat" width="100%"></a></td>
@@ -40,7 +40,7 @@ the numbers pass.
   </tr>
 </table>
 
-<sub>More: <a href="https://github.com/mikbalarikan/Siemens_NX_MCP">Siemens NX MCP</a> · <a href="https://github.com/TurkisiEngineering/turkisi-cad-agent">CAD Agent</a> · <a href="https://github.com/TurkisiEngineering/turkisi-cad-hub">CAD Hub</a> · <a href="https://github.com/mikbalarikan/nx-auto-mcp">nx-auto-mcp</a> · <a href="https://github.com/mikbalarikan/oguz-cad">oguz-cad</a> (printed parts from an autonomous CAD agent) · <a href="https://github.com/mikbalarikan/khan-explainer">khan-explainer</a> · <a href="https://github.com/mikbalarikan/video-use">video-use</a> · <a href="https://github.com/mikbalarikan/ML_for_ME">ML for Mechanical Engineers</a> · <a href="https://github.com/mikbalarikan/ADSA_PD">ADSA</a> (surface tension from droplet images)</sub>
+<sub>More: <a href="https://github.com/mikbalarikan/oguz-cad">oguz-cad</a> (printed parts from an autonomous CAD agent) · <a href="https://github.com/mikbalarikan/khan-explainer">khan-explainer</a> · <a href="https://github.com/mikbalarikan/video-use">video-use</a> · <a href="https://github.com/mikbalarikan/ML_for_ME">ML for Mechanical Engineers</a> · <a href="https://github.com/mikbalarikan/ADSA_PD">ADSA</a> (surface tension from droplet images)</sub>
 
 ## 📺 Türkişi Engineering
 
