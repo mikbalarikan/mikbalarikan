@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Muhammed İkbal Arıkan: I teach AI agents to draw real parts and measure every millimetre" width="100%">
+  <img src="assets/banner.svg" alt="Muhammed İkbal Arıkan • PhD researcher at KAUST • I teach AI agents to draw real parts and measure every millimetre" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mikbalarikan/"><img src="https://img.shields.io/badge/LinkedIn-mikbalarikan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D161F" alt="LinkedIn"></a>
-  <a href="mailto:muhammed.arikan@kaust.edu.sa"><img src="https://img.shields.io/badge/KAUST-email-22D3EE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D161F" alt="KAUST email"></a>
-  <a href="https://www.youtube.com/c/T%C3%BCrki%C5%9FiEngineering"><img src="https://img.shields.io/badge/YouTube-Türkişi_Engineering-FF3347?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D161F" alt="Türkişi Engineering on YouTube"></a>
-  <img src="https://komarev.com/ghpvc/?username=mikbalarikan&style=for-the-badge&color=E6FF1F&labelColor=0D161F&label=profile+views" alt="profile views">
+  <a href="https://www.linkedin.com/in/mikbalarikan/"><img src="https://img.shields.io/badge/LinkedIn-mikbalarikan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=091624" alt="LinkedIn"></a>
+  <a href="mailto:muhammed.arikan@kaust.edu.sa"><img src="https://img.shields.io/badge/KAUST-email-57DDFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=091624" alt="KAUST email"></a>
+  <a href="https://www.youtube.com/c/T%C3%BCrki%C5%9FiEngineering"><img src="https://img.shields.io/badge/YouTube-Türkişi_Engineering-FF3347?style=for-the-badge&logo=youtube&logoColor=white&labelColor=091624" alt="Türkişi Engineering on YouTube"></a>
+  <img src="https://komarev.com/ghpvc/?username=mikbalarikan&style=for-the-badge&color=AFFF38&labelColor=091624&label=profile+views" alt="profile views">
 </p>
 
 ### 👋 Hi, I'm İkbal
@@ -20,7 +20,7 @@ the numbers pass.
 - 🤝 **Open to:** collaborations on agentic AI for engineering, CAD benchmarks, MCP tooling
 
 <p align="center">
-  <img src="assets/pipeline.svg" alt="How my CAD agents work: input, planner, drafter, QA gate with a revise loop of at most 3 iterations, delivered STEP and report" width="100%">
+  <img src="assets/pipeline.svg" alt="KUMPAS team • From a spec or scan through CAD modeling and QA to STEP and a report, with up to three revisions" width="100%">
 </p>
 
 ## 🛠️ What I'm building
@@ -40,7 +40,7 @@ the numbers pass.
   </tr>
 </table>
 
-<sub>More: <a href="https://github.com/mikbalarikan/nx-auto-mcp">nx-auto-mcp</a> · <a href="https://github.com/mikbalarikan/oguz-cad">oguz-cad</a> (printed parts from an autonomous CAD agent) · <a href="https://github.com/mikbalarikan/khan-explainer">khan-explainer</a> · <a href="https://github.com/mikbalarikan/video-use">video-use</a> · <a href="https://github.com/mikbalarikan/ML_for_ME">ML for Mechanical Engineers</a> · <a href="https://github.com/mikbalarikan/ADSA_PD">ADSA</a> (surface tension from droplet images)</sub>
+<sub>More: <a href="https://github.com/mikbalarikan/Siemens_NX_MCP">Siemens NX MCP</a> · <a href="https://github.com/TurkisiEngineering/turkisi-cad-agent">CAD Agent</a> · <a href="https://github.com/TurkisiEngineering/turkisi-cad-hub">CAD Hub</a> · <a href="https://github.com/mikbalarikan/nx-auto-mcp">nx-auto-mcp</a> · <a href="https://github.com/mikbalarikan/oguz-cad">oguz-cad</a> (printed parts from an autonomous CAD agent) · <a href="https://github.com/mikbalarikan/khan-explainer">khan-explainer</a> · <a href="https://github.com/mikbalarikan/video-use">video-use</a> · <a href="https://github.com/mikbalarikan/ML_for_ME">ML for Mechanical Engineers</a> · <a href="https://github.com/mikbalarikan/ADSA_PD">ADSA</a> (surface tension from droplet images)</sub>
 
 ## 📺 Türkişi Engineering
 
@@ -51,14 +51,14 @@ the numbers pass.
 ## 🧰 Toolbox
 
 <p align="center">
-  <img src="https://img.shields.io/badge/build123d-OpenCascade-E6FF1F?style=flat-square&labelColor=0D161F" alt="build123d">
-  <img src="https://img.shields.io/badge/Siemens_NX-NXOpen-64BFFF?style=flat-square&labelColor=0D161F" alt="Siemens NX">
-  <img src="https://img.shields.io/badge/SolidWorks-API-FF3347?style=flat-square&labelColor=0D161F" alt="SolidWorks">
-  <img src="https://img.shields.io/badge/FreeCAD-Python-B7C3CD?style=flat-square&labelColor=0D161F" alt="FreeCAD">
-  <img src="https://img.shields.io/badge/trimesh-mesh_analysis-46D193?style=flat-square&labelColor=0D161F" alt="trimesh"><br>
-  <img src="https://img.shields.io/badge/Claude_Code-agents_%26_skills-D97757?style=flat-square&labelColor=0D161F" alt="Claude Code">
-  <img src="https://img.shields.io/badge/MCP-servers-ECF1F5?style=flat-square&labelColor=0D161F" alt="MCP">
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0D161F" alt="Python">
+  <img src="https://img.shields.io/badge/build123d-OpenCascade-AFFF38?style=flat-square&labelColor=091624" alt="build123d">
+  <img src="https://img.shields.io/badge/Siemens_NX-NXOpen-57DDFF?style=flat-square&labelColor=091624" alt="Siemens NX">
+  <img src="https://img.shields.io/badge/SolidWorks-API-FF3347?style=flat-square&labelColor=091624" alt="SolidWorks">
+  <img src="https://img.shields.io/badge/FreeCAD-Python-B7C3CD?style=flat-square&labelColor=091624" alt="FreeCAD">
+  <img src="https://img.shields.io/badge/trimesh-mesh_analysis-9DFF2E?style=flat-square&labelColor=091624" alt="trimesh"><br>
+  <img src="https://img.shields.io/badge/Claude_Code-agents_%26_skills-D97757?style=flat-square&labelColor=091624" alt="Claude Code">
+  <img src="https://img.shields.io/badge/MCP-servers-F4F8FF?style=flat-square&labelColor=091624" alt="MCP">
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=091624" alt="Python">
 </p>
 
 <p align="center">

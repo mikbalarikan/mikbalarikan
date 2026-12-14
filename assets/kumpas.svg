@@ -1,30 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 512 512" role="img" aria-label="KUMPAS">
-<title>KUMPAS</title>
-<g transform="translate(0 0) scale(1)">
-  <rect x="20" y="222" width="472" height="58" rx="10" fill="#B7C3CD" stroke="#070C11" stroke-width="14"/>
-  <g stroke="#070C11" stroke-width="5"><path d="M40,232V254M80,232V254M120,232V254M160,232V254M200,232V254M240,232V254M280,232V254M320,232V254M360,232V254M400,232V254M440,232V254"/><path d="M60,232V244M100,232V244M140,232V244M180,232V244M220,232V244M260,232V244M300,232V244M340,232V244M380,232V244M420,232V244M460,232V244"/></g>
-  <path d="M60,270 L130,270 L130,470 L98,500 L60,500 Z" fill="#B7C3CD" stroke="#070C11" stroke-width="14" stroke-linejoin="round"/>
-  <g><animateTransform attributeName="transform" type="translate" values="0 0;-26 0;-26 0;0 0;0 0"
-        keyTimes="0;.3;.55;.85;1" dur="6s" repeatCount="indefinite"/>
-    <path d="M382,270 L452,270 L452,500 L414,500 L382,470 Z" fill="#B7C3CD" stroke="#070C11" stroke-width="14" stroke-linejoin="round"/>
-  </g>
-  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0"
-        dur="3s" repeatCount="indefinite"/>
-    <rect x="96" y="96" width="320" height="300" rx="56" fill="#FF3347" stroke="#070C11" stroke-width="14"/>
-    <path d="M96,300 L416,300 L416,340 Q416,396 360,396 L152,396 Q96,396 96,340 Z" fill="#AF1537" opacity=".6"/>
-    <rect x="96" y="96" width="320" height="300" rx="56" fill="none" stroke="#070C11" stroke-width="14"/>
-    <rect x="136" y="140" width="240" height="150" rx="22" fill="#070C11"/>
-    <g transform="translate(256 205)"><g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 .08;1 1;1 1"
-        keyTimes="0;.9;.94;.98;1" dur="4.5s" repeatCount="indefinite"/><g transform="translate(-256 -205)">
-      <path d="M182.4,212.9 Q205.4,183 228.4,212.9" fill="none" stroke="#E6FF1F" stroke-width="12.6" stroke-linecap="round"/>
-      <path d="M283.6,212.9 Q306.6,183 329.6,212.9" fill="none" stroke="#E6FF1F" stroke-width="12.6" stroke-linecap="round"/>
-    </g></g></g>
-    <path d="M230.7,256.6 Q256,275 281.3,256.6" fill="none" stroke="#E6FF1F" stroke-width="9.2" stroke-linecap="round"/>
-    <circle cx="196" cy="340" r="15" fill="#ECF1F5" stroke="#070C11" stroke-width="7"/>
-    <circle cx="256" cy="340" r="15" fill="#ECF1F5" stroke="#070C11" stroke-width="7"/>
-    <circle cx="316" cy="340" r="15" fill="#ECF1F5" stroke="#070C11" stroke-width="7"/>
-    <circle cx="256" cy="52" r="34" fill="#FF3347" stroke="#070C11" stroke-width="14"><animate attributeName="fill" values="#FF3347;#ff8a96;#FF3347" dur="1.6s" repeatCount="indefinite"/></circle>
-    <path d="M236,52 L276,52 M256,32 L256,72" stroke="#070C11" stroke-width="9" stroke-linecap="round"/>
-    <rect x="244" y="80" width="24" height="22" fill="#808E9B" stroke="#070C11" stroke-width="8"/>
-  </g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="320" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+<title id="title">KUMPAS</title>
+<desc id="desc">Türkişi Engineering caliper mascot.</desc>
+<defs><linearGradient id="sky" x2=".9" y2=".7"><stop offset="0.000" stop-color="#132940"/><stop offset="0.500" stop-color="#091624"/><stop offset="1.000" stop-color="#050B14"/></linearGradient>
+<linearGradient id="steel" ><stop offset="0.000" stop-color="#47576D"/><stop offset="0.200" stop-color="#fff"/><stop offset="0.400" stop-color="#9da8b7"/><stop offset="0.600" stop-color="#ecf8ff"/><stop offset="0.800" stop-color="#778ca3"/><stop offset="1.000" stop-color="#162432"/></linearGradient>
+<linearGradient id="glass" x2=".25" y2=".8"><stop offset="0.000" stop-color="#57687a"/><stop offset="0.333" stop-color="#161d26"/><stop offset="0.667" stop-color="#05060c"/><stop offset="1.000" stop-color="#0b0d12"/></linearGradient>
+<linearGradient id="screw" x2=".7" y2="1"><stop offset="0.000" stop-color="#e8f5ff"/><stop offset="0.250" stop-color="#627486"/><stop offset="0.500" stop-color="#ebf6ff"/><stop offset="0.750" stop-color="#737c8a"/><stop offset="1.000" stop-color="#e4f6ff"/></linearGradient>
+
+<radialGradient id="beam"><stop stop-color="#086394" stop-opacity=".78"/><stop offset="1" stop-color="#086394" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#78cbe8" opacity=".18"/></pattern>
+<g id="jaw">
+ <path d="M-126 8h33v107l-20 17h-13Z" fill="url(#steel)" stroke="#213041" stroke-width="2"/>
+ <path d="M-126 10h23v103l-13 17h-10Z" fill="url(#screw)"/>
+ <rect x="-145" y="-10" width="63" height="39" rx="5" fill="url(#steel)" stroke="#253040" stroke-width="2"/>
+ <path d="M-135 -9v21m10-21V3m10-12V3m10-12v21m-32 17v-7h41" fill="none" stroke="#151925" stroke-width="3"/>
+</g>
+<g id="knob"><circle r="13" fill="#080b11"/><circle r="10.3" fill="url(#screw)" stroke="#aab1bb"/></g>
+<linearGradient id="shell0" x2=".38" y2="1"><stop offset="0.000" stop-color="#ff8891"/><stop offset="0.250" stop-color="#ff3347"/><stop offset="0.500" stop-color="#db0b21"/><stop offset="0.750" stop-color="#db0b21"/><stop offset="1.000" stop-color="#730717"/></linearGradient>
+
+<g id="bot0">
+ <rect x="-60" y="84" width="120" height="20" rx="9" fill="url(#steel)"/>
+ <use xlink:href="#jaw" transform="translate(0 0)"/><use xlink:href="#jaw" transform="scale(-1 1)"/>
+ <rect x="-10" y="-117" width="20" height="40" fill="url(#steel)"/>
+ <rect x="-105" y="-89" width="210" height="189" rx="43" fill="#730717" stroke="#050711" stroke-width="3"/>
+ <rect x="-105" y="-94" width="207" height="186" rx="43" fill="url(#shell0)" stroke="#db0b21" stroke-width="2"/>
+ <rect x="-100" y="-90" width="195" height="178" rx="39" fill="none" stroke="#ff8891" stroke-width="2" opacity=".48"/>
+ <path d="M-96-58Q-91-86-63-87H40" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".87" fill="none"/>
+ <path d="M-103 38H100" stroke="#ff8891" stroke-width="2"/>
+ <rect x="-86" y="-71" width="168" height="105" rx="29" stroke="#730717" stroke-width="4" fill="#05060a"/>
+ <rect x="-80" y="-66" width="157" height="94" rx="24" stroke="#3a3b41" stroke-width="1.6" fill="url(#glass)"/>
+ <path d="M-77-20V-39Q-77-61-55-62H51Q63-62 69-52Q-28-48-77-20" fill="#fff" opacity=".09"/>
+ <path d="M-32 -21v18M32 -21v18" stroke="#e6ff1f" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M-13 13q13 11 26 0" fill="none" stroke="#e6ff1f" stroke-width="7" stroke-linecap="round"/>
+ <use xlink:href="#knob" transform="translate(-41 60)"/><use xlink:href="#knob" transform="translate(-2 60)"/><use xlink:href="#knob" transform="translate(37 60)"/>
+ <circle cy="-123" r="23" fill="url(#shell0)" stroke="#730717" stroke-width="2"/>
+ <path d="M-17-129Q-14-140-4-141" stroke="#fff" stroke-width="2.7" fill="none"/>
+ <path d="M-13-123H13M0-136V-110" stroke="#080813" stroke-width="7"/>
+</g>
+</defs>
+<use xlink:href="#bot0" transform="translate(160 164) rotate(-7) scale(0.97)"/></svg>
